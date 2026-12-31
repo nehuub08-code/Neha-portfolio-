@@ -1,0 +1,6 @@
+{
+  "name": "Personal Digital Universe",
+  "description": "Personal digital command center and engineering portfolio featuring interactive project architecture, Tech Lab, Knowledge Hub, terminal shell, grounded AI assistant, and local admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Personal Digital Universe — Neha Vinod Borkar">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#111A2E" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="55%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <radialGradient id="subtleGlow" cx="84%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="12" fill="url(#bg)" />
+  <rect width="1200" height="260" rx="12" fill="url(#subtleGlow)" />
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accent)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="11.25" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5" />
+
+  <!-- Subtle architectural node mark on right -->
+  <g transform="translate(1010, 130)" fill="none">
+    <circle r="86" stroke="#334155" stroke-dasharray="4 6" stroke-width="1.2" />
+    <circle r="54" stroke="#475569" stroke-width="1.2" />
+    <circle r="24" stroke="#3B82F6" stroke-opacity="0.75" stroke-width="1.5" />
+    <circle r="5" fill="#06B6D4" />
+    <circle cx="0" cy="-86" r="4.5" fill="#3B82F6" />
+    <circle cx="82" cy="-26" r="4.5" fill="#6366F1" />
+    <circle cx="50" cy="70" r="4.5" fill="#06B6D4" />
+    <circle cx="-50" cy="70" r="4.5" fill="#10B981" />
+    <circle cx="-82" cy="-26" r="4.5" fill="#6366F1" />
+  </g>
+
+  <!-- Eyebrow -->
+  <text x="64" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#60A5FA" letter-spacing="1.6">
+    ENGINEERING PORTFOLIO  ·  REACT  ·  TYPESCRIPT  ·  EXPRESS  ·  GEMINI API
+  </text>
+
+  <!-- Title -->
+  <text x="64" y="124" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="46" font-weight="700" fill="#F8FAFC" letter-spacing="-0.8">
+    Personal Digital Universe
+  </text>
+
+  <!-- Subtitle -->
+  <text x="64" y="162" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="400" fill="#94A3B8">
+    Neha Vinod Borkar  —  B.Tech Computer Engineering, AI/ML, AI Agents &amp; Full-Stack Web
+  </text>
+
+  <!-- Clean hairline divider -->
+  <line x1="64" y1="188" x2="800" y2="188" stroke="#334155" stroke-width="1" />
+
+  <!-- Key metadata row -->
+  <g transform="translate(64, 216)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#CBD5E1">
+    <text x="0" y="0"><tspan fill="#60A5FA" font-weight="600">9.27</tspan> CGPA</text>
+    <text x="115" y="0" fill="#475569">|</text>
+    <text x="140" y="0"><tspan fill="#818CF8" font-weight="600">9.50</tspan> Sem 1 SGPA</text>
+    <text x="295" y="0" fill="#475569">|</text>
+    <text x="320" y="0"><tspan fill="#22D3EE" font-weight="600">5</tspan> Verified Certifications</text>
+    <text x="530" y="0" fill="#475569">|</text>
+    <text x="555" y="0"><tspan fill="#34D399" font-weight="600">5/5</tspan> Unit Tests Passing</text>
+  </g>
+</svg>
